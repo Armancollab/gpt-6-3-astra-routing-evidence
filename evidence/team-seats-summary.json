@@ -1,0 +1,81 @@
+{
+  "audit_date_utc": "2026-12-20T07:20:00Z",
+  "requested_model": "gpt-6.3-astra",
+  "endpoint": "https://chatgpt.com/backend-api/codex/responses",
+  "dubias_reference_bank": "2026-12-18T17:45:14.810Z",
+  "dubias_method": "shared-detector-v2 (lmfpd)",
+  "same_team_workspace_seats": [
+    {
+      "seat": "Team Seat 1",
+      "plan_type": "team",
+      "primary_5h_used_pct": 0,
+      "secondary_7d_used_pct": 0,
+      "active_limit": "premium",
+      "echoed_model": "gpt-6.3-astra",
+      "input_audio_http_status": 200,
+      "input_audio_error": null,
+      "safety_buffering_header_present": true,
+      "dubias_prediction": "gpt-6.3-astra",
+      "dubias_probability": 0.98706,
+      "dubias_per_sample": [
+        {"sample": 1, "top": "gpt-6.3-astra", "score": 3.48},
+        {"sample": 2, "top": "gpt-6.3-astra", "score": 2.842},
+        {"sample": 3, "top": "gpt-6.3-astra", "score": 3.579}
+      ]
+    },
+    {
+      "seat": "Team Seat 2",
+      "plan_type": "team",
+      "primary_5h_used_pct": 0,
+      "secondary_7d_used_pct": 0,
+      "active_limit": "premium",
+      "echoed_model": "gpt-6.3-astra",
+      "input_audio_http_status": 400,
+      "input_audio_error": "Audio input is not supported by this model.",
+      "safety_buffering_header_present": false,
+      "dubias_prediction": "gpt-5.6-luna",
+      "dubias_probability": 0.99999,
+      "dubias_per_sample": [
+        {"sample": 1, "top": "gpt-5.6-luna", "score": 4.148},
+        {"sample": 2, "top": "gpt-5.6-luna", "score": 3.959},
+        {"sample": 3, "top": "gpt-5.6-luna", "score": 3.912}
+      ]
+    },
+    {
+      "seat": "Team Seat 3",
+      "plan_type": "team",
+      "primary_5h_used_pct": 53,
+      "secondary_7d_used_pct": 8,
+      "active_limit": "premium",
+      "echoed_model": "gpt-6.3-astra",
+      "input_audio_http_status": 400,
+      "input_audio_error": "Audio input is not supported by this model.",
+      "safety_buffering_header_present": false,
+      "dubias_prediction": "gpt-5.6-luna",
+      "dubias_probability": 0.99998,
+      "dubias_per_sample": [
+        {"sample": 1, "top": "gpt-5.6-luna", "score": 4.589},
+        {"sample": 2, "top": "gpt-5.6-luna", "score": 3.845},
+        {"sample": 3, "top": "gpt-5.6-luna", "score": 3.115}
+      ]
+    },
+    {
+      "seat": "Team Seat 4",
+      "plan_type": "team",
+      "primary_5h_used_pct": 0,
+      "secondary_7d_used_pct": 0,
+      "active_limit": "premium",
+      "echoed_model": "gpt-6.3-astra",
+      "input_audio_http_status": 400,
+      "input_audio_error": "Audio input is not supported by this model.",
+      "safety_buffering_header_present": false,
+      "dubias_prediction": "gpt-5.6-luna",
+      "dubias_probability": 0.99948,
+      "dubias_per_sample": [
+        {"sample": 1, "top": "gpt-5.6-luna", "score": 2.843},
+        {"sample": 2, "top": "gpt-5.6-luna", "score": 4.186},
+        {"sample": 3, "top": "gpt-5.6-luna", "score": 3.009}
+      ]
+    }
+  ]
+}
