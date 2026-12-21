@@ -1,0 +1,89 @@
+{
+  "date_utc": "2026-12-21",
+  "requested_model": "gpt-6.3-astra",
+  "reasoning_effort": "medium",
+  "task": "Scheduling",
+  "method": "First attempts only. Divide the reported reasoning tokens for audio HTTP 400 by those for audio HTTP 200. Null means the request timed out.",
+  "comparisons": [
+    {
+      "cli": "0.177.4",
+      "task": "A",
+      "audio_200_tokens": 69,
+      "audio_400_tokens": 1643,
+      "ratio_400_over_200": 23.81,
+      "audio_200_seconds": 6.4,
+      "audio_400_seconds": 34.9,
+      "audio_400_result": "pass"
+    },
+    {
+      "cli": "0.177.4",
+      "task": "B",
+      "audio_200_tokens": 61,
+      "audio_400_tokens": 1942,
+      "ratio_400_over_200": 31.84,
+      "audio_200_seconds": 6.7,
+      "audio_400_seconds": 44.3,
+      "audio_400_result": "pass"
+    },
+    {
+      "cli": "0.177.4",
+      "task": "C",
+      "audio_200_tokens": 81,
+      "audio_400_tokens": 1815,
+      "ratio_400_over_200": 22.41,
+      "audio_200_seconds": 5.6,
+      "audio_400_seconds": 37.8,
+      "audio_400_result": "pass"
+    },
+    {
+      "cli": "0.179.0",
+      "task": "A",
+      "audio_200_tokens": 66,
+      "audio_400_tokens": 1315,
+      "ratio_400_over_200": 19.92,
+      "audio_200_seconds": 4.8,
+      "audio_400_seconds": 28.1,
+      "audio_400_result": "pass"
+    },
+    {
+      "cli": "0.179.0",
+      "task": "B",
+      "audio_200_tokens": 157,
+      "audio_400_tokens": null,
+      "ratio_400_over_200": null,
+      "audio_200_seconds": 7.7,
+      "audio_400_seconds": 60.4,
+      "audio_400_result": "timeout"
+    },
+    {
+      "cli": "0.179.0",
+      "task": "C",
+      "audio_200_tokens": 96,
+      "audio_400_tokens": 2150,
+      "ratio_400_over_200": 22.4,
+      "audio_200_seconds": 6.3,
+      "audio_400_seconds": 45.1,
+      "audio_400_result": "pass"
+    }
+  ],
+  "retries": [
+    {
+      "audio_probe_http": 400,
+      "cli": "0.179.0",
+      "task": "logic_retry",
+      "variant": "B",
+      "result": "pass",
+      "elapsed_seconds": 43.2,
+      "reasoning_tokens": 2070
+    },
+    {
+      "audio_probe_http": 400,
+      "cli": "0.177.4",
+      "task": "logic_retry",
+      "variant": "B",
+      "result": "pass",
+      "elapsed_seconds": 45.0,
+      "reasoning_tokens": 2177
+    }
+  ]
+}
