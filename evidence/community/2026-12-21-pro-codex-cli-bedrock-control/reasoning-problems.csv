@@ -1,0 +1,7 @@
+route,requested_model,reasoning_effort,problem1_correct,problem2_correct,reasoning_output_tokens,wall_seconds
+aws-bedrock,global.openai.gpt-6.3-astra,max,True,True,1669,28
+chatgpt-subscription,gpt-6.3-astra,max,True,True,8286,182
+chatgpt-subscription,gpt-6.3-astra,medium,False,True,3773,82
+chatgpt-subscription,gpt-6.3-astra,persistent,False,True,6663,148
+chatgpt-subscription,gpt-6.3-astra,ultra,True,True,6214,137
+chatgpt-subscription,gpt-6.3-astra,xhigh,True,True,6214,136

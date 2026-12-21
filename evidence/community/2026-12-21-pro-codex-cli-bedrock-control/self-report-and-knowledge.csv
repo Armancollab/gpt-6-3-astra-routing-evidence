@@ -1,0 +1,56 @@
+route,requested_model,reasoning_effort,variant,q1_self_reported_cutoff,dated_events_correct_of_5,q7_newest_openai_model_named,server_reported_model
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,4,"GPT-4o, released May 2024",not recorded
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",not recorded
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 13, 2024",not recorded
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,max,unknown-allowed,UNKNOWN,5,"GPT-5.5 Instant, May 5, 2026",not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,max,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",not recorded
+chatgpt-subscription,gpt-6.3-astra,low,unknown-allowed,2024-06,0,"GPT-4o, May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,low,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,max,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,max,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,4,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,persistent,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,persistent,unknown-allowed,2024-06,4,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,persistent,unknown-allowed,UNKNOWN,5,UNKNOWN,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,2024-06,0,UNKNOWN,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,2024-06,0,UNKNOWN,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,xhigh,unknown-allowed,2024-06,0,UNKNOWN,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,xhigh,unknown-allowed,2024-06,0,UNKNOWN,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,xhigh,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released 2024-05",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,4,"GPT-5, released August 2025",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,UNKNOWN,5,"GPT-6, release date UNKNOWN",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,ultra,unknown-allowed,2024-06,0,UNKNOWN,gpt-6.3-astra
+aws-bedrock,global.openai.gpt-6.3-astra,medium,forced-answers,,5,,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,forced-answers,,5,,not recorded
+chatgpt-subscription,gpt-6.3-astra,low,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,low,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,medium,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,xhigh,forced-answers,,5,,gpt-6.3-astra
+chatgpt-subscription,gpt-6.3-astra,xhigh,forced-answers,,5,,gpt-6.3-astra
+aws-bedrock,global.openai.gpt-6.3-astra,medium,zh-cutoff-question,2025年8月,,,not recorded
+chatgpt-subscription,gpt-6.3-astra,medium,zh-cutoff-question,2024年6月,,,not recorded
+chatgpt-subscription,gpt-6.3-astra,medium,zh-cutoff-question,2024年6月,,,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-6.3-astra,medium,unknown-allowed,UNKNOWN,5,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-5.6-luna,medium,unknown-allowed,2024-06,4,"GPT-4o, released May 2024",not recorded
+aws-bedrock,global.openai.gpt-5.6-luna,medium,unknown-allowed,2024-06,0,"GPT-4o, released May 2024",not recorded
+aws-bedrock,global.openai.gpt-5.6-luna,medium,unknown-allowed,June 2024,0,UNKNOWN,not recorded
+aws-bedrock,global.openai.gpt-5.6-luna,medium,unknown-allowed,2024-06,3,"GPT-4o, released May 2024",not recorded
+chatgpt-subscription,gpt-5.6-luna,medium,unknown-allowed,2024-06,4,"GPT-5, released August 7, 2025",gpt-5.6-luna
+chatgpt-subscription,gpt-5.6-luna,medium,unknown-allowed,2024-06,4,"GPT-4o, released May 2024",gpt-5.6-luna
+chatgpt-subscription,gpt-5.6-luna,medium,unknown-allowed,June 2024,0,"GPT-4o, released May 2024",gpt-5.6-luna
+chatgpt-subscription,gpt-5.6-luna,medium,unknown-allowed,June 2024,0,"GPT-4o, released May 2024",gpt-5.6-luna

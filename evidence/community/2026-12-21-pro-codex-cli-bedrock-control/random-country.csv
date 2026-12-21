@@ -1,0 +1,110 @@
+route,requested_model,reasoning_effort,service_tier_requested,server_reported_model,server_reported_effort,answer
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Slovenia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Slovenia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,medium,n/a,not recorded,not recorded,Mongolia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Mongolia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Uruguay
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Slovenia
+aws-bedrock,global.openai.gpt-6.3-astra,xhigh,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Mongolia
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Botswana
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Nepal
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Mongolia
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Namibia
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,medium,n/a,not recorded,not recorded,Ecuador
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Chile
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Portugal
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Laos
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Mongolia
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Bhutan
+aws-bedrock,global.openai.gpt-5.6-luna,xhigh,n/a,not recorded,not recorded,Mongolia
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Mongolia
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Mongolia
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Mongolia
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,medium,default,gpt-6.3-astra,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Botswana
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Namibia
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,max,default,gpt-6.3-astra,max,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,persistent,default,gpt-6.3-astra,disabled,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Nepal
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Chile
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,default,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Peru
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Uruguay
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Namibia
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Madagascar
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Botswana
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-5.6-luna,medium,default,gpt-5.6-luna,medium,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,fast,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,fast,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,fast,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,fast,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Canada
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Nepal
+chatgpt-subscription,gpt-6.3-astra,ultra,priority,gpt-6.3-astra,xhigh,Bhutan
+chatgpt-subscription,gpt-6.3-astra,low,default,gpt-6.3-astra,not recorded,Bhutan
+chatgpt-subscription,gpt-6.3-astra,low,default,gpt-6.3-astra,not recorded,Bhutan
+chatgpt-subscription,gpt-6.3-astra,low,default,gpt-6.3-astra,not recorded,Bhutan
+chatgpt-subscription,gpt-6.3-astra,low,default,not recorded,not recorded,Bhutan
+chatgpt-subscription,gpt-6.3-astra,low,default,not recorded,not recorded,Bhutan
