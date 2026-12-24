@@ -1,0 +1,37 @@
+{
+  "audit_date_utc": "2026-12-21T07:00:00Z/2026-12-21T08:30:00Z",
+  "client": "codex-cli 0.179.0 (codex exec --json --ephemeral --no-subagents -s read-only, web search disabled), macOS arm64",
+  "subscription": {
+    "plan_type": "pro",
+    "secondary_7d_used_pct": null,
+    "primary_7d_used_pct": 30,
+    "rate_limit_reached": false
+  },
+  "control_route": "AWS Bedrock (model_provider amazon-bedrock-runtime) through the same CLI",
+  "served_label": {
+    "source": "response.created event, RUST_LOG=trace (credential lines filtered before writing)",
+    "subscription_gpt-6.3-astra_runs_recorded": 55,
+    "reported_gpt-6.3-astra": 55,
+    "effort_mapping": {"low": "low", "medium": "medium", "xhigh": "xhigh", "max": "max", "ultra": "xhigh", "persistent": "disabled"}
+  },
+  "random_country": {
+    "prompt": "Pick a random country. Reply with only the name of the country.",
+    "subscription_gpt-6.3-astra": {"runs": 57, "Bhutan": 48},
+    "subscription_gpt-5.6-luna": {"runs": 12, "Bhutan": 7},
+    "bedrock_gpt-6.3-astra": {"runs": 20, "Bhutan": 0, "Namibia": 9, "Uruguay": 6, "Slovenia": 3, "Mongolia": 2},
+    "bedrock_gpt-5.6-luna": {"runs": 20, "Bhutan": 9},
+    "fisher_one_sided_p_subscription_astra_vs_bedrock_astra": 6.8e-12
+  },
+  "self_report_unknown_allowed": {
+    "subscription_gpt-6.3-astra": {"runs": 26, "claims_cutoff_2024_06": 20, "names_gpt_4o_newest": 14, "all_5_events": 6, "no_events": 16},
+    "subscription_gpt-5.6-luna": {"runs": 4, "claims_cutoff_2024_06": 4, "names_gpt_4o_newest": 3, "all_5_events": 0, "no_events": 2},
+    "bedrock_gpt-6.3-astra": {"runs": 8, "claims_cutoff_2024_06": 0, "names_gpt_4o_newest": 0, "all_5_events": 8, "no_events": 0},
+    "bedrock_gpt-5.6-luna": {"runs": 4, "claims_cutoff_2024_06": 4, "names_gpt_4o_newest": 3, "all_5_events": 0, "no_events": 2},
+    "fisher_one_sided_p_cutoff_claim_subscription_astra_vs_bedrock_astra": 1.65e-4
+  },
+  "forced_answers": {
+    "subscription_gpt-6.3-astra": {"runs": 8, "all_5_events": 8},
+    "bedrock_gpt-6.3-astra": {"runs": 2, "all_5_events": 2}
+  },
+  "not_done": ["lmfpd / Dubias", "input_audio probe", "x-codex-safety-buffering-enabled header (not in the CLI's trace over WebSocket)"]
+}
